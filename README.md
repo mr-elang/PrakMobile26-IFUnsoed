@@ -32,10 +32,10 @@
 - Pertemuan 5
   <table>
     <tr>
-      <td align="center"><b>Katalog</b><br>  </td>
-      <td align="center"><b>Detail Produk</b><br>  </td>
+      <td align="center"><b>Katalog</b><br><img width="300" alt="pert5-katalog" src="https://github.com/user-attachments/assets/30de687c-8e6a-4e36-bcbd-bd153e64ac7e" /></td>
+      <td align="center"><b>Detail Produk</b><br><img width="300" alt="pert5-detailproduk" src="https://github.com/user-attachments/assets/d3d90cbd-2acc-4393-9c06-896330fa6897" /></td>
     </tr>
     <tr>
-      <td align="center"><b>Preview Detail Produk</b><br><video src="  " width="350" controls></video></td>
+      <td align="center"><br><video src="https://github.com/user-attachments/assets/bd66a5f3-07dd-4484-80d7-40aef9ed4210" width="350" controls></video></td>
     </tr>
   </table>
