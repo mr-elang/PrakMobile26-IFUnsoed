@@ -11,6 +11,8 @@ composeBom = "2026.02.01"
 navigation = "2.8.8"
 material3 = "1.4.0"
 foundationLayout = "1.12.1"
+retrofit = "3.0.0"
+coil = "2.6.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -31,6 +33,10 @@ androidx-navigation-runtime-ktx = { group = "androidx.navigation", name = "navig
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation" }
 androidx-material3 = { group = "androidx.compose.material3", name = "material3", version.ref = "material3" }
 androidx-compose-foundation-layout = { group = "androidx.compose.foundation", name = "foundation-layout", version.ref = "foundationLayout" }
+retrofit = {module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit"}
+retrofit-converter-gson = {module = "com.squareup.retrofit2:converter-gson", version.ref = "retrofit"}
+coil-compose = {module = "io.coil-kt:coil-compose", version.ref = "coil"}
+
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

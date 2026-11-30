@@ -29,7 +29,13 @@
     </tr>
   </table>
 
-
-
-
-
+- Pertemuan 5
+  <table>
+    <tr>
+      <td align="center"><b>Katalog</b><br>  </td>
+      <td align="center"><b>Detail Produk</b><br>  </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Preview Detail Produk</b><br><video src="  " width="350" controls></video></td>
+    </tr>
+  </table>
